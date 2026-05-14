@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+
+
+
+    <EditText
+        android:id="@+id/Nome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="44dp"
+        android:ems="10"
+        android:inputType="text"
+        android:text="Nome do treino"
+        app:layout_constraintTop_toTopOf=""
+        tools:layout_editor_absoluteX="100dp" />
+
+    <Spinner
+        android:id="@+id/Atividade"
+        android:layout_width="409dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        app:layout_constraintTop_toBottomOf="@+id/Nome"
+        tools:layout_editor_absoluteX="1dp" />
+
+    <EditText
+        android:id="@+id/Data"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="56dp"
+        android:ems="10"
+        android:inputType="text"
+        android:text="Data do treino"
+        app:layout_constraintTop_toTopOf="@id/Atividade"
+        tools:layout_editor_absoluteX="94dp" />
+
+    <EditText
+        android:id="@+id/Duracao"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:ems="10"
+        android:inputType="number"
+        android:text="Duração do treino"
+        app:layout_constraintTop_toTopOf="@id/Data"
+        tools:layout_editor_absoluteX="94dp" />
+
+    <Spinner
+        android:id="@+id/Intensidade"
+        android:layout_width="409dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        app:layout_constraintTop_toBottomOf="@+id/Duracao"
+        tools:layout_editor_absoluteX="1dp" />
+
+    <CheckBox
+        android:id="@+id/Concluido"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="15dp"
+        android:layout_marginTop="24dp"
+        android:text="Concluido?"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/Intensidade" />
+
+
+    <Button
+        android:id="@+id/btnSalvar"
+        android:layout_width="146dp"
+        android:layout_height="61dp"
+        android:text="Salvar Treino"
+        tools:layout_editor_absoluteX="132dp"
+        android:layout_marginTop="35dp"
+        app:layout_constraintTop_toBottomOf="@+id/Concluido"
+        tools:layout_editor_absoluteY="445dp" />
+
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerTreinos"
+        android:layout_width="409dp"
+        android:layout_height="198dp"
+        tools:layout_editor_absoluteX="1dp"
+        tools:layout_editor_absoluteY="517dp"
+        app:layout_constraintTop_toBottomOf="@+id/btnSalvar" />
+
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
